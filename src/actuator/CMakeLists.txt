@@ -22,6 +22,7 @@ find_package(std_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(actuator_msgs REQUIRED)
 find_package(ament_index_cpp REQUIRED)
+find_package(yaml-cpp REQUIRED)
 
 include_directories(
   include
@@ -31,11 +32,12 @@ include_directories(
 # 测试可执行文件
 add_executable(test_node src/test.cpp)
 ament_target_dependencies(test_node rclcpp std_msgs geometry_msgs actuator_msgs ament_index_cpp)
+target_link_libraries(test_node yaml-cpp)
 
 # 主控制节点可执行文件
 add_executable(actuator_node src/actuator_node.cpp)
 ament_target_dependencies(actuator_node rclcpp std_msgs geometry_msgs actuator_msgs ament_index_cpp)
-target_link_libraries(actuator_node ${CMAKE_CURRENT_SOURCE_DIR}/library/can/libusb_can.so)
+target_link_libraries(actuator_node yaml-cpp ${CMAKE_CURRENT_SOURCE_DIR}/library/can/libusb_can.so)
 set_target_properties(actuator_node PROPERTIES
   INSTALL_RPATH "$ORIGIN"
   BUILD_WITH_INSTALL_RPATH TRUE
@@ -53,7 +55,7 @@ install(TARGETS test_node actuator_node
 
 # 安装配置文件到包路径
 install(
-  FILES config.json
+  FILES config.yaml
   DESTINATION share/${PROJECT_NAME}
 )
 

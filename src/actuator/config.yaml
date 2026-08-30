@@ -1,0 +1,161 @@
+control_frequency: 250
+command_topic: "/joint_cmd"
+state_topic: "/joint_state"
+
+joints:
+  FR_hip:
+    module_id: 1
+    channel_id: 2
+    motor_id: 1
+    axis: 1
+    offset: 0.0
+    pos_limit:
+      min: -0.76
+      max: 0.76
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  FR_knee:
+    module_id: 1
+    channel_id: 2
+    motor_id: 2
+    axis: -1
+    offset: 0.0
+    pos_limit:
+      min: -2.3
+      max: 2.3
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  FR_calf:
+    module_id: 1
+    channel_id: 2
+    motor_id: 3
+    axis: -1
+    offset: -2.563
+    pos_limit:
+      min: -2.56
+      max: 2.0
+
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  FL_hip:
+    module_id: 1
+    channel_id: 1
+    motor_id: 1
+    axis: 1
+    offset: 0.0
+    pos_limit:
+      min: -0.76
+      max: 0.76
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  FL_knee:
+    module_id: 1
+    channel_id: 1
+    motor_id: 2
+    axis: 1
+    offset: 0.0
+    pos_limit:
+      min: -2.3
+      max: 2.3
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  FL_calf:
+    module_id: 1
+    channel_id: 1
+    motor_id: 3
+    axis: 1
+    offset: -2.563
+    pos_limit:
+      min: -2.56
+      max: 2.0
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  RR_hip:
+    module_id: 2
+    channel_id: 2
+    motor_id: 1
+    axis: -1
+    offset: 0.0
+    pos_limit:
+      min: -0.76
+      max: 0.76
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  RR_knee:
+    module_id: 2
+    channel_id: 2
+    motor_id: 2
+    axis: -1
+    offset: 0.0
+    pos_limit:
+      min: -2.3
+      max: 2.3
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  RR_calf:
+    module_id: 2
+    channel_id: 2
+    motor_id: 3
+    axis: -1
+    offset: -2.563
+    pos_limit:
+      min: -2.56
+      max: 2.0
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  RL_hip:
+    module_id: 2
+    channel_id: 1
+    motor_id: 1
+    axis: -1
+    offset: 0.0
+    pos_limit:
+      min: -0.76
+      max: 0.76
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  RL_knee:
+    module_id: 2
+    channel_id: 1
+    motor_id: 2
+    axis: 1
+    offset: 0.0
+    pos_limit:
+      min: -2.3
+      max: 2.3
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
+
+  RL_calf:
+    module_id: 2
+    channel_id: 1
+    motor_id: 3
+    axis: 1
+    offset: -2.563
+    pos_limit:
+      min: -2.56
+      max: 2.0
+    torque_limit: 30
+    temp_limit: 80.0
+    speed_limit: 16
